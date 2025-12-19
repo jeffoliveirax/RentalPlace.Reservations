@@ -1,0 +1,16 @@
+@PlaceRental.Reservations.API_HostAddress = http://localhost:5035
+@ReservationId = 014b1d8f-044d-4b11-9caf-b909c3a605c0
+
+GET {{PlaceRental.Reservations.API_HostAddress}}/api/v2/reservations/{{ReservationId}}
+Accept: application/json
+
+###
+
+GET {{PlaceRental.Reservations.API_HostAddress}}/api/reservations/{{ReservationId}}
+Accept: application/json
+x-api-version: 2
+
+###
+
+GET {{PlaceRental.Reservations.API_HostAddress}}/api/reservations/{{ReservationId}}?version=1
+Accept: application/json
